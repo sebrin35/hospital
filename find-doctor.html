@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>EthioCare HMS – Find a Doctor</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: '#1A73E8',
+            primaryDark: '#1557b0',
+            softBlue: '#E7F0FF',
+            pageBlue: '#BFD8FF'
+          },
+          boxShadow: {
+            smooth: '0 18px 45px rgba(15, 23, 42, 0.10)'
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-white text-slate-800">
+  <!-- Top Navbar (same as home) -->
+  <header class="bg-white shadow-sm">
+    <div class="max-w-6xl mx-auto px-4">
+      <div class="flex items-center justify-between h-16">
+        <!-- Logo -->
+        <div class="flex items-center gap-2">
+          <div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center text-white text-xs font-bold">
+            EC
+          </div>
+          <div class="font-semibold text-slate-900">
+            EthioCare <span class="text-primary">HMS</span>
+          </div>
+        </div>
+
+        <!-- Center nav -->
+        <nav class="hidden md:flex items-center gap-6 text-sm">
+          <a href="index.html" class="hover:text-primary transition">Home</a>
+          <a href="find-doctor.html" class="text-primary font-medium">Find a Doctor</a>
+          <a href="#" class="hover:text-primary transition">Departments</a>
+          <a href="#" class="hover:text-primary transition">Emergency</a>
+        </nav>
+
+        <!-- Right actions -->
+        <div class="flex items-center gap-3">
+          <span class="hidden sm:inline text-sm text-slate-600 cursor-pointer hover:text-primary">🔍</span>
+          <button class="px-4 py-1.5 text-sm rounded-full border border-primary text-primary hover:bg-primary hover:text-white transition">
+            Login
+          </button>
+          <button class="px-4 py-1.5 text-sm rounded-full bg-primary text-white hover:bg-primaryDark transition">
+            Sign Up
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Page main blue area -->
+  <main class="bg-[#B9D6FF] min-h-[calc(100vh-64px)]">
+    <div class="max-w-6xl mx-auto px-4 py-10 md:py-12">
+      <!-- Title + subtitle -->
+      <section class="text-center mb-8 md:mb-10">
+        <h1 class="text-2xl md:text-3xl font-semibold text-slate-900 mb-2">
+          Find a Doctor
+        </h1>
+        <p class="text-sm text-slate-700">
+          Search for specialists, view their profiles, and book appointments with ease.[file:1]
+        </p>
+      </section>
+
+      <!-- Search bar -->
+      <section class="mb-8">
+        <div class="max-w-3xl mx-auto">
+          <div class="bg-white rounded-full shadow-sm px-5 py-2 flex items-center gap-2">
+            <span class="text-slate-400 text-sm">🔍</span>
+            <input
+              type="text"
+              placeholder="Search doctors by name or specialty..."
+              class="w-full text-sm outline-none border-none bg-transparent placeholder:text-slate-400"
+            />
+          </div>
+        </div>
+      </section>
+
+      <!-- Doctor cards grid -->
+      <section class="grid md:grid-cols-3 gap-6 mb-10">
+        <!-- Card template -->
+        <!-- 1. Dr. Almaz Bekele -->
+        <article class="bg-white rounded-2xl shadow-smooth px-6 py-6 flex flex-col items-center text-center">
+          <div class="w-20 h-20 rounded-full bg-slate-200 mb-4 overflow-hidden">
+            <img src="doctor-almaz.jpg" alt="Dr. Almaz Bekele" class="w-full h-full object-cover" />
+          </div>
+          <h3 class="text-sm font-semibold text-slate-900 mb-1">Dr. Almaz Bekele</h3>
+          <p class="text-xs text-slate-500 mb-1">Cardiology</p>
+          <p class="text-[11px] text-slate-500 mb-1">12 Years Experience</p>
+          <p class="text-[11px] text-slate-500 mb-4">
+            Mon - Fri, 9:00 AM - 5:00 PM
+          </p>
+          <button class="w-full bg-primary text-white text-xs font-semibold py-2 rounded-full mb-2 hover:bg-primaryDark transition">
+            Book Appointment
+          </button>
+          <button class="w-full border border-slate-300 text-xs font-semibold py-2 rounded-full hover:border-primary hover:text-primary transition">
+            View Profile
+          </button>
+        </article>
+
+        <!-- 2. Dr. Kebede Worku -->
+        <article class="bg-white rounded-2xl shadow-smooth px-6 py-6 flex flex-col items-center text-center">
+          <div class="w-20 h-20 rounded-full bg-slate-200 mb-4 overflow-hidden">
+            <img src="doctor-kebede.jpg" alt="Dr. Kebede Worku" class="w-full h-full object-cover" />
+          </div>
+          <h3 class="text-sm font-semibold text-slate-900 mb-1">Dr. Kebede Worku</h3>
+          <p class="text-xs text-slate-500 mb-1">Pediatrics</p>
+          <p class="text-[11px] text-slate-500 mb-1">8 Years Experience</p>
+          <p class="text-[11px] text-slate-500 mb-4">
+            Tue, Thu, Sat, 10:00 AM - 4:00 PM
+          </p>
+          <button class="w-full bg-primary text-white text-xs font-semibold py-2 rounded-full mb-2 hover:bg-primaryDark transition">
+            Book Appointment
+          </button>
+          <button class="w-full border border-slate-300 text-xs font-semibold py-2 rounded-full hover:border-primary hover:text-primary transition">
+            View Profile
+          </button>
+        </article>
+
+        <!-- 3. Dr. Sofia Mohammed -->
+        <article class="bg-white rounded-2xl shadow-smooth px-6 py-6 flex flex-col items-center text-center">
+          <div class="w-20 h-20 rounded-full bg-slate-200 mb-4 overflow-hidden">
+            <img src="doctor-sofia.jpg" alt="Dr. Sofia Mohammed" class="w-full h-full object-cover" />
+          </div>
+          <h3 class="text-sm font-semibold text-slate-900 mb-1">Dr. Sofia Mohammed</h3>
+          <p class="text-xs text-slate-500 mb-1">Dermatology</p>
+          <p class="text-[11px] text-slate-500 mb-1">15 Years Experience</p>
+          <p class="text-[11px] text-slate-500 mb-4">
+            Mon, Wed, Fri, 8:00 AM - 12:00 PM
+          </p>
+          <button class="w-full bg-primary text-white text-xs font-semibold py-2 rounded-full mb-2 hover:bg-primaryDark transition">
+            Book Appointment
+          </button>
+          <button class="w-full border border-slate-300 text-xs font-semibold py-2 rounded-full hover:border-primary hover:text-primary transition">
+            View Profile
+          </button>
+        </article>
+
+        <!-- 4. Dr. Tekle Gebre -->
+        <article class="bg-white rounded-2xl shadow-smooth px-6 py-6 flex flex-col items-center text-center">
+          <div class="w-20 h-20 rounded-full bg-slate-200 mb-4 overflow-hidden">
+            <img src="doctor-tekle.jpg" alt="Dr. Tekle Gebre" class="w-full h-full object-cover" />
+          </div>
+          <h3 class="text-sm font-semibold text-slate-900 mb-1">Dr. Tekle Gebre</h3>
+          <p class="text-xs text-slate-500 mb-1">Orthopedics</p>
+          <p class="text-[11px] text-slate-500 mb-1">10 Years Experience</p>
+          <p class="text-[11px] text-slate-500 mb-4">
+            Mon - Fri, 1:00 PM - 7:00 PM
+          </p>
+          <button class="w-full bg-primary text-white text-xs font-semibold py-2 rounded-full mb-2 hover:bg-primaryDark transition">
+            Book Appointment
+          </button>
+          <button class="w-full border border-slate-300 text-xs font-semibold py-2 rounded-full hover:border-primary hover:text-primary transition">
+            View Profile
+          </button>
+        </article>
+
+        <!-- 5. Dr. Helen Lemma -->
+        <article class="bg-white rounded-2xl shadow-smooth px-6 py-6 flex flex-col items-center text-center">
+          <div class="w-20 h-20 rounded-full bg-slate-200 mb-4 overflow-hidden">
+            <img src="doctor-helen.jpg" alt="Dr. Helen Lemma" class="w-full h-full object-cover" />
+          </div>
+          <h3 class="text-sm font-semibold text-slate-900 mb-1">Dr. Helen Lemma</h3>
+          <p class="text-xs text-slate-500 mb-1">Neurology</p>
+          <p class="text-[11px] text-slate-500 mb-1">7 Years Experience</p>
+          <p class="text-[11px] text-slate-500 mb-4">
+            Wed, Fri, 9:00 AM - 3:00 PM
+          </p>
+          <button class="w-full bg-primary text-white text-xs font-semibold py-2 rounded-full mb-2 hover:bg-primaryDark transition">
+            Book Appointment
+          </button>
+          <button class="w-full border border-slate-300 text-xs font-semibold py-2 rounded-full hover:border-primary hover:text-primary transition">
+            View Profile
+          </button>
+        </article>
+
+        <!-- 6. Dr. Yosef Tadesse -->
+        <article class="bg-white rounded-2xl shadow-smooth px-6 py-6 flex flex-col items-center text-center">
+          <div class="w-20 h-20 rounded-full bg-slate-200 mb-4 overflow-hidden">
+            <img src="doctor-yosef.jpg" alt="Dr. Yosef Tadesse" class="w-full h-full object-cover" />
+          </div>
+          <h3 class="text-sm font-semibold text-slate-900 mb-1">Dr. Yosef Tadesse</h3>
+          <p class="text-xs text-slate-500 mb-1">General Surgery</p>
+          <p class="text-[11px] text-slate-500 mb-1">20 Years Experience</p>
+          <p class="text-[11px] text-slate-500 mb-4">
+            Mon, Tue, Thu, 8:00 AM - 6:00 PM
+          </p>
+          <button class="w-full bg-primary text-white text-xs font-semibold py-2 rounded-full mb-2 hover:bg-primaryDark transition">
+            Book Appointment
+          </button>
+          <button class="w-full border border-slate-300 text-xs font-semibold py-2 rounded-full hover:border-primary hover:text-primary transition">
+            View Profile
+          </button>
+        </article>
+      </section>
+
+      <!-- Pagination -->
+      <section class="flex items-center justify-center gap-4 text-xs text-slate-700">
+        <button class="flex items-center gap-1 text-slate-600 hover:text-primary">
+          <span>&lt;</span>
+          <span>Previous</span>
+        </button>
+        <div class="flex items-center gap-1">
+          <button class="w-7 h-7 rounded-full bg-white text-primary font-semibold shadow-sm">
+            1
+          </button>
+          <button class="w-7 h-7 rounded-full text-slate-600 hover:bg-white hover:shadow-sm">
+            2
+          </button>
+        </div>
+        <button class="flex items-center gap-1 text-slate-600 hover:text-primary">
+          <span>Next</span>
+          <span>&gt;</span>
+        </button>
+      </section>
+    </div>
+  </main>
+</body>
+</html>
